@@ -1,1 +1,1 @@
-I design and build AI agent systems — the tools they use, the channels they're reached through, the access they're trusted with, and the clouds they run in.
+I design and build backend and distributed systems — durable messaging, zero-trust gateways, content-addressed artifacts — and the cloud they run on.
