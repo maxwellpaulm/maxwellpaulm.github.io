@@ -1,1 +1,1 @@
-I design and build backend and distributed systems — durable messaging, zero-trust gateways, content-addressed artifacts — and the cloud they run on.
+I design and build the backend and distributed systems behind AI agents — durable messaging, zero-trust gateways, and the cloud they run on.
