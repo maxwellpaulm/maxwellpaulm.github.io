@@ -20,7 +20,7 @@ title = "Channels"
 org = "P-1 AI"
 year = "2026"
 summary = "A messaging service that puts an AI agent in the tools engineers already use — Slack, Teams, Linear, Planner, and email — rather than only its own UI."
-detail = "Every surface is an adapter behind one contract, so adding one means writing an adapter, not changing the core. A message is persisted before it is acknowledged, the core drives an agent session, and the answer is rendered back in the surface's own idiom: Block Kit, Adaptive Cards, Linear activities, email threads. Users answer approvals and questions in place, and every action is attributed to a real user with their own permissions."
+detail = "Every surface is an adapter behind contracts grouped by surface type — chat, work tracking, email — so adding one means writing an adapter, not changing the core. A message is persisted before it is acknowledged, the core drives an agent session, and the answer is rendered back in the surface's own idiom: Block Kit, Adaptive Cards, Linear activities, email threads. Users answer approvals and questions in place, and every action is attributed to a real user with their own permissions."
 
 [[work]]
 title = "Capabilities"
